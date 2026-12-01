@@ -1,0 +1,40 @@
+# Rendered media & audio artifacts
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.blend
+*.blend1
+*.exr
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Pipeline output / logs / caches
+output/
+frames/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.status
+*.svg
+*.csv
+
+# OS / editor / local env
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.env
+.env.*
+*.pat
+*.token
